@@ -1,7 +1,0 @@
-Duplicate found: order 1000 (customer 2101, amount 738, time 2026-12-14 18:56)
-Duplicate found: order 2000 (customer 2482, amount 4307, time 2026-12-14 10:21)
-Duplicate found: order 3000 (customer 2381, amount 9429, time 2026-12-14 12:7)
-Duplicate found: order 4000 (customer 4151, amount 7630, time 2026-12-14 2:1)
-Duplicate found: order 5000 (customer 2718, amount 3746, time 2026-12-14 16:2)
-Total orders checked : 50000
-Total duplicates     : 50
