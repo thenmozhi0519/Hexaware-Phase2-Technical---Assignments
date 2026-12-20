@@ -1,0 +1,134 @@
+--------------
+INSERT INTO patient (patient_name, address, phone)
+VALUES ('Sangeetha Mohan', '9 Nehru Nagar, Trichy', '9876500011')
+--------------
+
+--------------
+INSERT INTO visit (patient_id, doctor_id, visit_date, diagnosis, prescription)
+VALUES (LAST_INSERT_ID(), 5, '2026-12-18', 'Seasonal flu', 'Paracetamol and rest')
+--------------
+
+--------------
+INSERT INTO billing (visit_id, bill_amount)
+VALUES (LAST_INSERT_ID(), 400.00)
+--------------
+
+--------------
+SELECT bill_id, visit_id, bill_amount, status FROM billing WHERE bill_id = 10
+--------------
+
++---------+----------+-------------+--------+
+| bill_id | visit_id | bill_amount | status |
++---------+----------+-------------+--------+
+|      10 |        6 |      450.00 | OPEN   |
++---------+----------+-------------+--------+
+--------------
+UPDATE billing SET status = 'PAID' WHERE bill_id = 10
+--------------
+
+--------------
+SELECT bill_id, visit_id, bill_amount, status FROM billing WHERE bill_id = 10
+--------------
+
++---------+----------+-------------+--------+
+| bill_id | visit_id | bill_amount | status |
++---------+----------+-------------+--------+
+|      10 |        6 |      450.00 | PAID   |
++---------+----------+-------------+--------+
+--------------
+SELECT patient_id, patient_name, phone FROM patient WHERE patient_id = 4
+--------------
+
++------------+----------------+------------+
+| patient_id | patient_name   | phone      |
++------------+----------------+------------+
+|          4 | Kavitha Selvam | 9876500004 |
++------------+----------------+------------+
+--------------
+UPDATE patient SET phone = '9876500099' WHERE patient_id = 4
+--------------
+
+--------------
+SELECT patient_id, patient_name, phone FROM patient WHERE patient_id = 4
+--------------
+
++------------+----------------+------------+
+| patient_id | patient_name   | phone      |
++------------+----------------+------------+
+|          4 | Kavitha Selvam | 9876500099 |
++------------+----------------+------------+
+--------------
+SELECT bill_id, visit_id, bill_amount, status FROM billing WHERE status = 'CANCELLED'
+--------------
+
++---------+----------+-------------+-----------+
+| bill_id | visit_id | bill_amount | status    |
++---------+----------+-------------+-----------+
+|       9 |       12 |      650.00 | CANCELLED |
++---------+----------+-------------+-----------+
+--------------
+DELETE FROM billing WHERE status = 'CANCELLED'
+--------------
+
+--------------
+SELECT COUNT(*) AS cancelled_bills_left FROM billing WHERE status = 'CANCELLED'
+--------------
+
++----------------------+
+| cancelled_bills_left |
++----------------------+
+|                    0 |
++----------------------+
+--------------
+SELECT p.patient_name, v.visit_date, d.doctor_name, v.diagnosis
+FROM visit v
+JOIN patient p ON v.patient_id = p.patient_id
+JOIN doctor d ON v.doctor_id = d.doctor_id
+WHERE v.visit_date >= '2026-11-01' AND v.visit_date < '2026-12-01'
+ORDER BY v.visit_date
+--------------
+
++-----------------+------------+-----------------------+--------------------------+
+| patient_name    | visit_date | doctor_name           | diagnosis                |
++-----------------+------------+-----------------------+--------------------------+
+| Kavitha Selvam  | 2026-11-02 | Dr. Karthik Rajan     | Viral fever              |
+| Senthil Murugan | 2026-11-05 | Dr. Arun Kumar        | High blood pressure      |
+| Divya Bharathi  | 2026-11-09 | Dr. Lakshmi Narayanan | Stomach infection        |
+| Arjun Prakash   | 2026-11-14 | Dr. Priya Subramanian | Wrist fracture follow-up |
+| Ravi Kumar      | 2026-11-18 | Dr. Suresh Babu       | Fever with body pain     |
+| Fathima Begum   | 2026-11-22 | Dr. Meena Raghavan    | Palpitations             |
+| Vignesh Raj     | 2026-11-27 | Dr. Karthik Rajan     | Cough                    |
++-----------------+------------+-----------------------+--------------------------+
+--------------
+SELECT dept.dept_name, doc.doctor_name
+FROM department dept
+JOIN doctor doc ON doc.dept_id = dept.dept_id
+ORDER BY dept.dept_name, doc.doctor_name
+--------------
+
++------------------+-----------------------+
+| dept_name        | doctor_name           |
++------------------+-----------------------+
+| Cardiology       | Dr. Arun Kumar        |
+| Cardiology       | Dr. Meena Raghavan    |
+| General Medicine | Dr. Lakshmi Narayanan |
+| General Medicine | Dr. Suresh Babu       |
+| Orthopaedics     | Dr. Priya Subramanian |
+| Paediatrics      | Dr. Karthik Rajan     |
++------------------+-----------------------+
+--------------
+SELECT dept.dept_name, COUNT(*) AS number_of_doctors
+FROM department dept
+JOIN doctor doc ON doc.dept_id = dept.dept_id
+GROUP BY dept.dept_name
+ORDER BY dept.dept_name
+--------------
+
++------------------+-------------------+
+| dept_name        | number_of_doctors |
++------------------+-------------------+
+| Cardiology       |                 2 |
+| General Medicine |                 2 |
+| Orthopaedics     |                 1 |
+| Paediatrics      |                 1 |
++------------------+-------------------+

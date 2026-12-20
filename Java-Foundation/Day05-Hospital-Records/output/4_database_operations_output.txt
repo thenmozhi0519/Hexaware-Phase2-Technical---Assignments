@@ -1,0 +1,85 @@
+--------------
+CREATE DATABASE hospital_practice
+--------------
+
+--------------
+SHOW DATABASES
+--------------
+
++--------------------+
+| Database           |
++--------------------+
+| hospital_db        |
+| hospital_practice  |
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+--------------
+CREATE TABLE test_visit (
+    id INT PRIMARY KEY,
+    note VARCHAR(50)
+) ENGINE=InnoDB
+--------------
+
+--------------
+INSERT INTO test_visit VALUES (1, 'first test row')
+--------------
+
+--------------
+SHOW TABLES
+--------------
+
++-----------------------------+
+| Tables_in_hospital_practice |
++-----------------------------+
+| test_visit                  |
++-----------------------------+
+--------------
+RENAME TABLE test_visit TO test_visit_old
+--------------
+
+--------------
+SHOW TABLES
+--------------
+
++-----------------------------+
+| Tables_in_hospital_practice |
++-----------------------------+
+| test_visit_old              |
++-----------------------------+
+--------------
+SELECT * FROM test_visit_old
+--------------
+
++----+----------------+
+| id | note           |
++----+----------------+
+|  1 | first test row |
++----+----------------+
+--------------
+DROP DATABASE hospital_practice
+--------------
+
+--------------
+SHOW DATABASES
+--------------
+
++--------------------+
+| Database           |
++--------------------+
+| hospital_db        |
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+--------------
+CREATE DATABASE hospital_practice
+--------------
+
+--------------
+SHOW TABLES
+--------------
+
