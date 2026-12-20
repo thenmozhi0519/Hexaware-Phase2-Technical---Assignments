@@ -1,0 +1,6 @@
+DEL-MUM-BLR-MUM-DEL  ->  palindrome? true
+del > mum > blr > mum > DEL  ->  palindrome? true
+DEL, MUM, CHE, HYD, CHE, MUM, DEL  ->  palindrome? true
+DEL-MUM-BLR-CHE  ->  palindrome? false
+DEL-MUM-BLR-DEL  ->  palindrome? false
+KOL  ->  palindrome? true

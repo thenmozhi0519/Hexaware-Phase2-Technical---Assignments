@@ -1,0 +1,10 @@
+=== Lookup: parcel evlo hub la irukku ===
+TRK1001 -> last scanned at DEL
+TRK1004 -> last scanned at HYD
+TRK9999 -> not found
+
+=== Parcels scanned twice at the same hub ===
+Parcel TRK1001 scanned 2 times at hub DEL
+Parcel TRK1002 scanned 2 times at hub MUM
+Parcel TRK1004 scanned 2 times at hub HYD
+Total duplicate scans found: 3

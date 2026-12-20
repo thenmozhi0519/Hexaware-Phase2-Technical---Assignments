@@ -1,0 +1,10 @@
+Insertion order (mixed)  : HYD CHE MUM BLR DEL KOL PUN AHM JAI LKO
+Height of tree (mixed)   : 4
+Steps to find PUN        : 3
+
+Insertion order (sorted) : AHM BLR CHE DEL HYD JAI KOL LKO MUM PUN
+Height of tree (sorted)  : 10
+Steps to find PUN        : 10
+
+Search KOL : true
+Search GOA : false

@@ -1,0 +1,18 @@
+=== Undo demo using MyStack ===
+Order amount: 500
+Edited to 700
+Edited to 900
+Undo -> 700
+Undo -> 500
+
+=== Dispatch line using MyQueue ===
+Orders added: 101, 102, 103
+Dispatching order 101
+Dispatching order 102
+Dispatching order 103
+
+=== 100,000 push/pop and enqueue/dequeue ===
+MyStack        : 7.832961 ms
+Built-in Stack : 24.950209 ms
+MyQueue        : 7.089219 ms
+Built-in Queue : 25.116522 ms

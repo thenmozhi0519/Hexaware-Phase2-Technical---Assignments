@@ -1,0 +1,4 @@
+Total orders: 50000
+Linear search for 1000 orders : 34.295369 ms
+Binary search for 1000 orders : 0.580659 ms
+Order 25000 found: customer 4948, amount 3216

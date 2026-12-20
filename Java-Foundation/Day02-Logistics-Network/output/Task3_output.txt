@@ -1,0 +1,19 @@
+=== Adjacency list ===
+DEL : JAI LKO AHM 
+MUM : AHM PUN 
+BLR : PUN CHE HYD 
+CHE : BLR KOL 
+HYD : PUN BLR KOL 
+KOL : LKO HYD CHE 
+PUN : MUM BLR HYD 
+AHM : DEL JAI MUM 
+JAI : DEL AHM 
+LKO : DEL KOL 
+
+=== BFS: fewest hops ===
+DEL to CHE : DEL -> LKO -> KOL -> CHE   (3 hops)
+JAI to BLR : JAI -> AHM -> MUM -> PUN -> BLR   (4 hops)
+MUM to KOL : MUM -> PUN -> HYD -> KOL   (3 hops)
+
+=== DFS: hubs reachable from central depot (DEL) ===
+DEL JAI AHM MUM PUN BLR CHE KOL LKO HYD 

@@ -1,0 +1,4 @@
+Hourly parcel counts : 24 hours
+Busiest 4-hour window: hour 16 to hour 19
+Total parcels        : 2160
+Average per hour     : 540.0
