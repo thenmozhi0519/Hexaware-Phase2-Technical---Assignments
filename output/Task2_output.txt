@@ -1,0 +1,17 @@
+Bubble sort trace (descending) on small array
+Start  : [40, 15, 90, 25, 60, 10]
+Pass 1 : [40, 90, 25, 60, 15, 10]
+Pass 2 : [90, 40, 60, 25, 15, 10]
+Pass 3 : [90, 60, 40, 25, 15, 10]
+
+Sorting 10,000 orders by amount
+Bubble sort   O(n^2)     : 126.106481 ms
+Merge sort    O(n log n) : 15.251762 ms
+Built-in sort            : 9.933329 ms
+
+Top 5 orders by amount (merge sort result):
+Order 7481  amount 9999
+Order 6484  amount 9997
+Order 2661  amount 9996
+Order 7711  amount 9996
+Order 2572  amount 9994

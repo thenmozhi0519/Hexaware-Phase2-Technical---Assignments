@@ -1,0 +1,7 @@
+Denominations: 500,200,100,50,20,10,5,2,1   Refund: 1289
+Greedy result : 9 coins
+DP result     : 9 coins
+
+Denominations: 4,3,1   Refund: 6
+Greedy result : 3 coins  (4+1+1)
+DP result     : 2 coins  (3+3)
