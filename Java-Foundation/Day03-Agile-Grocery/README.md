@@ -12,13 +12,3 @@ Product used for this assignment: FreshBasket, a grocery ordering and home-deliv
 | 4 | Given / When / Then for five stories, including negative scenarios | 4_Acceptance_Criteria.md |
 | 5 | MoSCoW, Fibonacci points, Planning Poker, reference story | 2_Product_Backlog.md and 5_Estimation.md |
 | 6 | JIRA board with Definition of Ready and Definition of Done | 6_DoR_DoD.md and the JIRA screenshots below |
-
-## JIRA screenshots
-
-Backlog view:
-
-![JIRA backlog](JIRA_Backlog.png)
-
-Board view:
-
-![JIRA board](JIRA_Board.png)
