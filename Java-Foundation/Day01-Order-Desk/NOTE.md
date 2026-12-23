@@ -10,14 +10,6 @@ Dataset: orders.csv (50,000 orders: orderId, customerId, amount, createdAt), gen
 | 4. Undo and dispatch line | Own Stack (LIFO) and own Queue (FIFO), array based | push/pop/enqueue/dequeue O(1) | O(n) | Undo needs the last edit first (Stack). Dispatch must be first come first served (Queue). Own versions were compared with built-in Stack and Queue (LinkedList). |
 | 5. Minimum coins for refund | Greedy vs Dynamic Programming | Greedy O(k), DP O(amount x k) | Greedy O(1), DP O(amount) | Greedy is fast and correct for normal denominations (500,200,100,...). It fails for {4,3,1} with amount 6 (greedy 4+1+1 = 3 coins, best 3+3 = 2 coins). DP tries all options and always gives the minimum. (k = number of denominations) |
 
-## Observed timings (from my run)
-
-Replace these with the numbers from your own console output (they change on every machine).
-
-- Task 1: Linear search for 1000 orders = ____ ms, Binary search for 1000 orders = ____ ms
-- Task 2: Bubble = ____ ms, Merge = ____ ms, Built-in = ____ ms (10,000 orders)
-- Task 4: MyStack = ____ ms vs Built-in Stack = ____ ms, MyQueue = ____ ms vs Built-in Queue = ____ ms
-
 ## What I learned
 
 - Choosing the right data structure changes performance more than writing clever code.
