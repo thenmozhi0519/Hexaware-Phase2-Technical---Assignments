@@ -1,83 +1,63 @@
-# Task 4 - Acceptance Criteria (Given / When / Then)
+# 4. Acceptance Criteria
 
-Five stories are covered. Every story has at least one negative scenario.
+## Introduction
 
-## US-01 Search for a product
+Acceptance Criteria define the conditions that must be satisfied for a User Story to be considered complete.
 
-Scenario 1: Product found
-- Given I am on the home screen
-- When I type "milk" in the search box and tap Search
-- Then I see a list of products with "milk" in the name, showing photo, price and weight, within 2 seconds
+We use the Given / When / Then format.
 
-Scenario 2 (negative): Product not found
-- Given I am on the home screen
-- When I search for "xyzabc"
-- Then I see the message "No products found" and a list of popular categories
+- **Given:** The initial condition.
+- **When:** The action performed.
+- **Then:** The expected result.
 
-## US-05 Cart
+## Story 1 – US-02: Search Products
 
-Scenario 1: Add an item
-- Given I am viewing a product that is in stock
-- When I tap "Add to cart"
-- Then the item appears in my cart with quantity 1 and the cart total is updated
+**Given:** The customer opens the grocery application.
 
-Scenario 2: Remove an item
-- Given my cart has two different items
-- When I remove one item
-- Then the cart shows only the remaining item and the total reduces by the price of the removed item
+**When:** The customer enters "Milk" in the search bar.
 
-Scenario 3 (negative): Quantity above stock
-- Given a product has only 3 units in stock
-- When I try to set the quantity to 5
-- Then I see the message "Only 3 available" and the quantity stays at 3
+**Then:** The application should display matching milk products.
 
-## US-06 Apply a coupon code
+**Negative Scenario:**
 
-Scenario 1: Valid coupon
-- Given my cart total is Rs. 800 and coupon SAVE10 gives 10% off on orders above Rs. 500
-- When I apply SAVE10
-- Then a discount of Rs. 80 is shown and my total becomes Rs. 720
+**Given:** The customer enters a product name that does not exist.
 
-Scenario 2 (negative): Expired coupon
-- Given coupon OLD20 expired yesterday
-- When I apply OLD20
-- Then I see "This coupon has expired" and my total does not change
+**When:** The search is performed.
 
-Scenario 3 (negative): Cart below minimum value
-- Given my cart total is Rs. 300 and SAVE10 needs a minimum of Rs. 500
-- When I apply SAVE10
-- Then I see "Add items worth Rs. 200 more to use this coupon" and no discount is applied
+**Then:** The application should display "No products found."
 
-## US-07 Pay for the order
+## Story 2 – US-05: Add Products to Cart
 
-Scenario 1: Successful UPI payment
-- Given my cart total is Rs. 720 and I selected UPI
-- When I complete the payment in my UPI app
-- Then my order is placed and I see the status "Order placed"
+**Given:** The customer is viewing available grocery products.
 
-Scenario 2 (negative): Payment failure
-- Given I selected card payment
-- When the bank declines the payment
-- Then I see "Payment failed. Please try again or choose another method", the order is not placed and my cart items are kept
+**When:** The customer clicks the Add to Cart option.
 
-Scenario 3: Cash on delivery
-- Given cash on delivery is available for my pincode
-- When I choose cash on delivery and place the order
-- Then my order is placed with the label "Pay on delivery"
+**Then:** The selected product should be added to the shopping cart.
 
-## US-10 Track the order status
+## Story 3 – US-08: Secure Online Payment
 
-Scenario 1: Status changes
-- Given my order is placed
-- When the store packs the order
-- Then the status on my order screen changes to "Packed"
+**Given:** The customer has products in the cart and proceeds to checkout.
 
-Scenario 2: Out for delivery
-- Given the status is "Out for delivery"
-- When I open the order screen
-- Then I see the delivery partner's name and the expected arrival time
+**When:** The customer completes a valid payment.
 
-Scenario 3 (negative): Delayed delivery
-- Given my delivery slot is 6 PM to 8 PM and the order has not arrived
-- When the slot ends
-- Then I get a notification "Your order is delayed" with a new expected time
+**Then:** The application should display payment confirmation.
+
+## Story 4 – US-10: View Order Status
+
+**Given:** The customer has placed an order with a valid order ID.
+
+**When:** The customer opens the order status page.
+
+**Then:** The application should display the current order status.
+
+## Story 5 – US-12: Receive Delivery Notifications
+
+**Given:** The customer's order status changes to Out for Delivery.
+
+**When:** The delivery status is updated.
+
+**Then:** The customer should receive a delivery notification.
+
+## Conclusion
+
+Acceptance Criteria help the development team understand the expected behaviour of each feature and provide clear conditions for testing.
