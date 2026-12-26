@@ -1,29 +1,41 @@
-# Task 6 - Definition of Ready and Definition of Done
+# 6. Definition of Ready and Definition of Done
 
-Both lists are recorded in JIRA as tasks (see the JIRA screenshots in README.md).
+## 1. Definition of Ready (DoR)
 
-## Definition of Ready (DoR)
+Definition of Ready describes the conditions that a User Story must satisfy before the development team starts working on it.
 
-A story can enter a sprint only when:
+### DoR Checklist
 
-- [ ] It is written in the format "As a (role), I want (goal), so that (benefit)"
-- [ ] Acceptance criteria are written in Given / When / Then form
-- [ ] It passes the INVEST checklist
-- [ ] The team has estimated it with story points
-- [ ] It is small enough to finish within one sprint
-- [ ] Dependencies on other stories or outside teams are identified and cleared
-- [ ] Designs or mockups are available if the story needs screens
-- [ ] The Product Owner has prioritised it and is available for questions
+- [ ] User Story is clearly written.
+- [ ] Acceptance Criteria are defined.
+- [ ] Priority is assigned.
+- [ ] Dependencies are identified.
+- [ ] Story Points are estimated.
+- [ ] The story is understandable to the development team.
 
-## Definition of Done (DoD)
+## 2. Definition of Done (DoD)
 
-A story is Done only when:
+Definition of Done describes the conditions that must be satisfied before a User Story is considered completed.
 
-- [ ] Code is written and reviewed by at least one other developer
-- [ ] Unit tests are written and passing
-- [ ] Every acceptance criterion is tested and passed by the tester
-- [ ] There are no open critical or high-priority bugs
-- [ ] Code is merged to the main branch and the build pipeline passes
-- [ ] The feature is deployed to the test environment
-- [ ] Technical notes or API documentation are updated
-- [ ] The Product Owner has accepted the story in the Sprint Review
+### DoD Checklist
+
+- [ ] Development is completed.
+- [ ] Code review is completed.
+- [ ] Testing is successfully completed.
+- [ ] No critical bugs remain.
+- [ ] Acceptance Criteria are satisfied.
+- [ ] The completed work is reviewed and accepted.
+
+## 3. Difference Between DoR and DoD
+
+| Definition of Ready | Definition of Done |
+|---|---|
+| Before development starts | After development is completed |
+| Checks whether the story is ready | Checks whether the story is complete |
+| Focuses on requirements | Focuses on completion and quality |
+
+## Conclusion
+
+Definition of Ready ensures that the team understands the work before starting it.
+
+Definition of Done ensures that the completed work meets the agreed quality and acceptance conditions.
