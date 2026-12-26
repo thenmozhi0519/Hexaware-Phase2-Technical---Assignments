@@ -1,39 +1,50 @@
-# Task 2 - Epics and User Stories (FreshBasket)
+# 2. Product Backlog
 
-User story format: As a (role), I want (goal), so that (benefit).
+## Project: Online Grocery Delivery Application
 
-## Epics
+The Product Backlog contains the Epics and User Stories required to develop the application.
 
-| Epic | Description |
-|---|---|
-| E1 - Browse and Search | Help customers find the products they want |
-| E2 - Cart and Checkout | Let customers collect items, apply offers and pay |
-| E3 - Delivery and Tracking | Let customers pick a delivery slot and follow the order until it arrives |
+### Epic 1 – Browse and Search
 
-## Prioritised product backlog
+**Jira Epic ID: OGDA-1**
 
-Priority uses MoSCoW (Must have, Should have, Could have). Points use the Fibonacci scale, explained in 5_Estimation.md.
+| ID | Jira ID | User Story |
+|---|---|---|
+| US-01 | OGDA-4 | As a customer, I want to view grocery categories so that I can find products easily. |
+| US-02 | OGDA-5 | As a customer, I want to search for products so that I can find specific items. |
+| US-03 | OGDA-6 | As a customer, I want to filter products by price so that I can find affordable items. |
+| US-04 | OGDA-7 | As a customer, I want to view product details so that I can make purchasing decisions. |
 
-| ID | Epic | User story | Priority | Points |
-|---|---|---|---|---|
-| US-01 | E1 | As a customer, I want to search for a product by name, so that I can find the item quickly. | Must | 5 |
-| US-03 | E1 | As a customer, I want to see the product photo, price, weight and stock status, so that I can decide before adding it to my cart. | Must | 2 |
-| US-05 | E2 | As a customer, I want to add and remove items in my cart and see the total with delivery charge, so that I know what I am buying and paying. | Must | 3 |
-| US-07 | E2 | As a customer, I want to pay using UPI, card or cash on delivery, so that I can pay in the way I prefer. | Must | 8 |
-| US-09 | E3 | As a customer, I want to choose a delivery time slot, so that I am at home when the order arrives. | Must | 5 |
-| US-10 | E3 | As a customer, I want to see my order status (packed, out for delivery, delivered), so that I know when it will arrive. | Must | 5 |
-| US-11 | E3 | As a delivery partner, I want to update the order status from my phone, so that the customer always sees the correct status. | Must | 5 |
-| US-02 | E1 | As a customer, I want to filter products by category and price, so that I can narrow down my choices. | Should | 3 |
-| US-06 | E2 | As a customer, I want to apply a coupon code in my cart, so that the discount is reflected in my total. | Should | 5 |
-| US-08 | E2 | As a customer, I want to receive an order confirmation by SMS and email, so that I know my order is placed. | Should | 3 |
-| US-04 | E1 | As a customer, I want to save items to a favourites list, so that I can reorder them quickly next time. | Could | 2 |
-| US-12 | E3 | As a customer, I want to rate the delivery after it arrives, so that the store can improve its service. | Could | 2 |
+### Epic 2 – Cart and Checkout
 
-Total backlog size: 48 story points.
+**Jira Epic ID: OGDA-2**
 
-## Why this priority
+| ID | Jira ID | User Story |
+|---|---|---|
+| US-05 | OGDA-8 | As a customer, I want to add products to my cart so that I can purchase them later. |
+| US-06 | OGDA-9 | As a customer, I want to update product quantities so that I can manage my order. |
+| US-07 | OGDA-10 | As a customer, I want to remove products from my cart so that I can change my order. |
+| US-08 | OGDA-11 | As a customer, I want to make secure online payments so that I can complete my purchase. |
 
-- Must have: without these, a customer cannot search, buy, pay and receive an order. US-11 is Must because US-10 (tracking) cannot work if the delivery partner cannot update the status.
-- Should have: important and valuable, but the app can launch without them (filters, coupons, confirmation messages).
-- Could have: nice to have if time is left (favourites, delivery rating).
-- Won't have in this release: voice search and subscription plans. They are out of scope for the first release.
+### Epic 3 – Delivery Tracking
+
+**Jira Epic ID: OGDA-3**
+
+| ID | Jira ID | User Story |
+|---|---|---|
+| US-09 | OGDA-12 | As a customer, I want to place an order so that my groceries can be delivered. |
+| US-10 | OGDA-13 | As a customer, I want to view my order status so that I know its progress. |
+| US-11 | OGDA-14 | As a customer, I want to track my delivery so that I know when it will arrive. |
+| US-12 | OGDA-15 | As a customer, I want to receive delivery notifications so that I stay informed. |
+
+### Backlog Summary
+
+| Item | Total |
+|---|---:|
+| Epics | 3 |
+| User Stories | 12 |
+
+All 12 User Stories have been created and organised under their respective Epics in the Jira project.
+
+**Jira Project:** Online Grocery Delivery Application  
+**Project Key:** OGDA
