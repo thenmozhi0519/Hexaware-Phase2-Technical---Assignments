@@ -1,49 +1,65 @@
-# Task 3 - INVEST Review
+# 3. INVEST Checklist Review
 
-INVEST: a good user story is Independent, Negotiable, Valuable, Estimable, Small and Testable.
+## Introduction
 
-## Stories that failed the first check and were rewritten
+INVEST is a checklist used to evaluate the quality of User Stories.
 
-## INVEST Checklist – Initial Evaluation
+INVEST stands for:
 
-| ID | User Story | Independent | Negotiable | Valuable | Estimable | Small | Testable |
-|---|---|---|---|---|---|---|---|
-| US-01 | View Grocery Categories | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-02 | Search Products | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-03 | Filter Products by Price | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-04 | View Product Details | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-05 | Add Products to Cart | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-06 | Update Product Quantity | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-07 | Remove Products from Cart | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-08 | Secure Online Payment | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-09 | Place an Order | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-10 | View Order Status | **No** | Yes | Yes | Yes | Yes | Yes |
-| US-11 | Track Delivery | Yes | Yes | Yes | Yes | Yes | Yes |
-| US-12 | Receive Delivery Notifications | Yes | Yes | Yes | Yes | Yes | **No** |
+- **I – Independent:** The story should be independent of other stories.
+- **N – Negotiable:** Details can be discussed and refined.
+- **V – Valuable:** The story should provide value to the customer.
+- **E – Estimable:** The effort required should be understandable.
+- **S – Small:** The story should be small enough to complete.
+- **T – Testable:** The story should have clear conditions for testing.
 
-**Failed Stories:**
+## INVEST Evaluation of All 12 User Stories
 
-- US-10 – Independent: Requires order information to display actual order status.
-- US-12 – Testable: The notification requirement does not specify when notifications should be sent.
+| ID | Independent | Negotiable | Valuable | Estimable | Small | Testable |
+|---|---|---|---|---|---|---|
+| US-01 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-02 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-03 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-04 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-05 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-06 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-07 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-08 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-09 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-10 | No | Yes | Yes | Yes | Yes | Yes |
+| US-11 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-12 | Yes | Yes | Yes | Yes | Yes | No |
 
-## Rewritten User Stories
+## Stories That Failed INVEST
 
-### US-10 – Original Story
+### 1. US-10 – View Order Status
+
+**Original User Story:**
 
 As a customer, I want to view my order status so that I know its progress.
 
-**Problem:** Depends on order information to display the actual status.
+**Failed Criterion:** Independent
 
-**Rewritten Story:**
+**Reason:** Displaying the actual order status requires order information from the order management functionality.
+
+**Rewritten User Story:**
 
 As a customer, I want to view the status of an order using its order ID so that I can check its current progress.
 
-### US-12 – Original Story
+### 2. US-12 – Receive Delivery Notifications
+
+**Original User Story:**
 
 As a customer, I want to receive delivery notifications so that I stay informed.
 
-**Problem:** It does not clearly specify when notifications should be triggered.
+**Failed Criterion:** Testable
 
-**Rewritten Story:**
+**Reason:** The original story does not clearly specify when a notification should be triggered.
+
+**Rewritten User Story:**
 
 As a customer, I want to receive a notification when my order is out for delivery so that I know it will arrive soon.
+
+## Conclusion
+
+The INVEST checklist helped identify areas where User Stories needed improvement. Two stories were rewritten to make their requirements clearer and more specific.
